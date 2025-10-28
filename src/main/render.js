@@ -24,5 +24,5 @@ function createCard(item) {
 <p class="text-gray-800">${item.price.toLocaleString('fa-IR')}</p> <div class=  "flex justify-between items-center mt-6.5 "><div class="flex gap-0 justify-center items-center"><button id="inc-${item.id}" class=" bg-[hsl(186.58,100%,28.63%)] w-5 h-5 rounded-b-sm rounded-t-sm rounded-r-sm text-sm text-amber-50 ">+</button><span class="inline-block w-5 h-5  text-sm text-center">${getCount(item.id)}</span><button id="dec-${item.id}" class="bg-[hsl(186.58,100%,28.63%)] rounded-b-sm rounded-t-sm w-5 h-5  text-sm text-amber-50">-</button></div><p id="item-total-${item.id}" class=" absolute left-1 pl-4 text-gray-800 ">0تومان</p></div></div>
   `
   return card;
-  
+  //comit
 }
